@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyperday Privacy</title>
+<style>
+  :root { --bg:#ffffff; --text:#1c1c1e; --muted:#6e6e73; --line:#e5e5ea; --accent:#d28a1e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b0b0c; --text:#f2f2f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#f0a23a; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:30px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  .updated { color:var(--muted); font-size:14px; margin:0 0 24px; }
+  .lead { font-size:18px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+  ul { padding-left:20px; } li { margin:4px 0; }
+  .wrap { overflow-x:auto; }
+  b { color:var(--text); }
+  .accent { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hyperday <span class="accent">Privacy</span></h1>
+  <p class="updated">Last updated 1 December 2026 · Hyperday 1.0 on the App Store</p>
+  <p class="lead">Your day stays on your iPhone. Hyperday has no accounts and no servers, and it doesn't track you.</p>
+
+  <h2>What Hyperday uses</h2>
+  <div class="wrap"><table>
+    <tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+    <tr><td><b>Calendar events</b> (only if you allow it)</td><td>Shows your events in Today, Calendar, Stats and the Lock Screen card, and applies your color rules</td><td>Read on your iPhone only. Never uploaded, never changed.</td></tr>
+    <tr><td><b>Blocks, steps, categories and colors</b> you create</td><td>The app itself</td><td>Saved in Hyperday's own storage on your iPhone</td></tr>
+    <tr><td><b>Daily history</b></td><td>Stats, streaks and Plan vs real</td><td>Saved in Hyperday's own storage on your iPhone</td></tr>
+    <tr><td><b>Photos you take or pick for a task</b></td><td>Shown with that task</td><td>Saved in Hyperday on your iPhone. Never read, analysed or uploaded.</td></tr>
+    <tr><td><b>Your words in "Plan with words"</b></td><td>Turned into blocks</td><td>Processed on your iPhone. Never sent anywhere.</td></tr>
+  </table></div>
+
+  <h2>What Hyperday does not do</h2>
+  <ul>
+    <li>No accounts or sign-in.</li>
+    <li>No servers, cloud sync or network requests. The only exception is the App Store, which handles the Pro purchase.</li>
+    <li>No analytics, crash reporting or tracking.</li>
+    <li>No ads.</li>
+    <li>Hyperday never creates, edits or deletes events in your calendars.</li>
+    <li>No Apple Health and no location.</li>
+  </ul>
+
+  <h2>Hyperday Pro</h2>
+  <p>Pro is a one-time in-app purchase handled by Apple. Hyperday never sees your payment details. It only asks the App Store whether this Apple Account has bought Pro.</p>
+
+  <h2>Lock Screen, Siri and notifications</h2>
+  <ul>
+    <li>iOS draws the Lock Screen card and the widgets from data Hyperday keeps on your iPhone.</li>
+    <li>"Add a block in Hyperday" goes through Siri. Apple handles the speech under its own privacy policy. Hyperday only receives the block's title, length and start time.</li>
+    <li>Reminders and the weekly recap are local notifications scheduled on your iPhone.</li>
+  </ul>
+
+  <h2>Your control</h2>
+  <ul>
+    <li>Turn calendar access off at any time in <b>Settings › Privacy &amp; Security › Calendars › Hyperday</b>.</li>
+    <li>Weekly backups go to <b>Files › On My iPhone › Hyperday</b>, and you can delete them there.</li>
+    <li>Deleting the app deletes everything.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If a future version ever sends anything off your iPhone, this page will say exactly what and why before that version ships.</p>
+</main>
+</body>
+</html>
